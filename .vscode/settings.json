@@ -1,0 +1,20 @@
+{
+  "sqltools.connections": [
+    {
+      "pgOptions": {
+        "ssl": {
+          "rejectUnauthorized": true
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "ep-polished-breeze-b6f2o4za-pooler.c-2.sa-east-1.aws.neon.tech",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "Neon Ecommerce",
+      "database": "neondb",
+      "username": "neondb_owner",
+      "password": "npg_Zw3LqAs8XnBc"
+    }
+  ]
+}
